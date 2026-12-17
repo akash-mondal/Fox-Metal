@@ -1,0 +1,24 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		A1 = {isa = PBXBuildFile; fileRef = A2;};
+		A2 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Src/main.m; sourceTree = "<group>";};
+		A3 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Mint.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		A4 = {isa = PBXGroup; children = (A2, A5); sourceTree = "<group>";};
+		A5 = {isa = PBXGroup; children = (A3); name = Products; sourceTree = "<group>";};
+		A6 = {isa = PBXSourcesBuildPhase; files = (A1);};
+		A7 = {isa = PBXNativeTarget; buildConfigurationList = A8; buildPhases = (A6); name = Mint; productName = Mint; productReference = A3; productType = "com.apple.product-type.application";};
+		A8 = {isa = XCConfigurationList; buildConfigurations = (A9); defaultConfigurationName = Release;};
+		A9 = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+			PRODUCT_NAME = Mint; PRODUCT_BUNDLE_IDENTIFIER = com.example.foxmetal; DEVELOPMENT_TEAM = "";
+			CODE_SIGN_STYLE = Automatic; CODE_SIGN_IDENTITY = "Apple Development"; GENERATE_INFOPLIST_FILE = YES; SDKROOT = iphoneos;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0; TARGETED_DEVICE_FAMILY = 1; INFOPLIST_KEY_UILaunchScreen_Generation = YES;};};
+		B1 = {isa = XCConfigurationList; buildConfigurations = (B2); defaultConfigurationName = Release;};
+		B2 = {isa = XCBuildConfiguration; name = Release; buildSettings = {SDKROOT = iphoneos;};};
+		B3 = {isa = PBXProject; buildConfigurationList = B1; compatibilityVersion = "Xcode 14.0"; mainGroup = A4; productRefGroup = A5; projectDirPath = ""; projectRoot = ""; targets = (A7); attributes = {TargetAttributes = {A7 = {DevelopmentTeam = ""; ProvisioningStyle = Automatic;};};};};
+	};
+	rootObject = B3;
+}

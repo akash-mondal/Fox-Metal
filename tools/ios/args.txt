@@ -1,0 +1,14 @@
+# MGSV Ground Zeroes iPhone launch arguments (copied to the app's Documents/args.txt; relative
+# paths are relative to Documents). Settings changed in the in-game menu (mgsv_settings.ini) apply on top.
+--game_data_root=game
+--user_data_root=userdata
+--gpu_plugin=xenos --headless=true --window_presenter=false
+--mgsv_native=on --mgsv_native_api=metal
+--gpu_skip_rendering=true --gpu_skip_rendering_keep_memexport=true
+--vulkan_skip_rendering_small_shared_memory=false --readback_memexport_fast=false
+--mgsv_native_fence_wait=false
+--vsync=false --mgsv_native_vsync=false
+--mgsv_rt_shadows=false --mgsv_rt_hybrid=false --mgsv_rt_light_shadows=false --mgsv_rt_ao=false
+--mgsv_rt_gi=false --mgsv_rt_reflections=false
+--audio_device_frames=256
+--log_level=info --log_file=logs/mgsv.log --log_max_file_size_mb=16 --log_max_files=2

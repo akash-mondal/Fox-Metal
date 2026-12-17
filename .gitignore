@@ -1,0 +1,30 @@
+# Upstream checkouts (see README, Build it) and build trees
+/.up/
+/rexglue-sdk/
+/XenosRecomp/
+/thirdparty/
+/extracted/
+gz/out/
+gz/generated/
+gz/runs/
+__pycache__/
+*.log
+.DS_Store
+
+# Game-derived or made from your own disc: never commit any of it
+*.xex
+*.iso
+*.qar
+*.dat
+*.spv
+*.metallib
+*.ipa
+*.ppm
+*.gray
+*.mp4
+*.json.gz
+spirv/
+spirv_metal/
+metallib/
+shader_cache/
+tools/ios/AppIcon-1024.png
